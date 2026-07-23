@@ -1,0 +1,22 @@
+extract_tasks:
+  description: >
+    Analyze the meeting transcript below and extract all concrete action items.
+
+    For each action item capture:
+      - name: a short title
+      - description: one or two sentences on what must be done
+      - assignee: the person responsible (null if nobody was named)
+      - due_date: an ISO date (YYYY-MM-DD), null if no timing was given
+
+    Today's date is {today}. Resolve every relative date ("Friday", "next Tuesday",
+    "end of next week", "July 30th") into an absolute ISO date based on that.
+    Do NOT invent tasks that were not actually agreed to in the meeting.
+
+    Transcript:
+    ---
+    {transcript}
+    ---
+  expected_output: >
+    A JSON object with a single key "tasks" whose value is a list of task objects,
+    each with the keys: name, description, assignee, due_date.
+  agent: task_extractor

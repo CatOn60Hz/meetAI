@@ -1,0 +1,24 @@
+Weekly Product Sync - Meeting Transcript
+
+Sarah: Thanks everyone for joining. First item: the onboarding redesign. Priya, can you
+finish the new signup wireframes? We need them before the design review.
+
+Priya: Sure, I'll have the wireframes done by this Friday.
+
+Sarah: Great. Second, the API rate-limiting bug that customers reported. Jaden, that's
+yours - please investigate and ship a fix by end of next week.
+
+Jaden: Got it. I'll dig into the logs today and aim for a fix by next Friday.
+
+Sarah: We also need the Q3 metrics deck for the board. I'll take that one and have a
+draft ready by July 30th.
+
+Marco: Don't forget we promised the enterprise customer a follow-up call. Someone needs
+to schedule that for next Tuesday.
+
+Sarah: Good catch, Marco - can you own scheduling the enterprise follow-up call for
+next Tuesday?
+
+Marco: Yes, I'll set it up.
+
+Sarah: Perfect. Let's wrap. Thanks all.
